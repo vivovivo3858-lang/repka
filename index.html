@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talky - Голосовой чат</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="home-container">
+    <div class="home-content">
+      <div class="home-header">
+        <img src="/img/logo.svg" alt="Talky Logo" class="logo-image logo-lg" />
+        <h1 class="home-title">Talky</h1>
+        <p class="home-subtitle">Простой голосовой чат</p>
+      </div>
+
+      <div class="home-card">
+        <div class="card-icon">🎙️</div>
+        <h2>Начните общение</h2>
+        <p>Создайте комнату и пригласите друзей</p>
+        <button id="createRoomBtn" class="btn btn-primary btn-large">
+          Создать комнату
+        </button>
+      </div>
+
+      <div class="telegram-section">
+        <p class="telegram-text">Подпишись на телеграм канал</p>
+        <a href="https://t.me/Talky_Link" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+          <span>📱 Talky_Link</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/logo.js"></script>
+  <script src="/js/components.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>
